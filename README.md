@@ -1,6 +1,5 @@
 # WordPress-HTML-CSS
 Documentation for custom HTML and CSS in WordPress posts
-## COLORED BACKGROUND BEHIND TEXT
 <img width="1006" height="173" alt="image" src="https://github.com/user-attachments/assets/ea1d4545-8d74-4073-86a3-cc89c35d41d2" />
 <p
   class="has-background wp-block-paragraph"
@@ -8,7 +7,6 @@ Documentation for custom HTML and CSS in WordPress posts
 >
   Nhưng tình cảm của Naruto dành cho Sasuke lại càng thú vị hơn.
 </p>
-## BLOCKQUOTE  
 <img width="583" height="523" alt="image" src="https://github.com/user-attachments/assets/c0e70ec5-839b-4eda-912d-92e24fe4d8e4" />
 <blockquote>
   <p>
@@ -32,7 +30,6 @@ Documentation for custom HTML and CSS in WordPress posts
     → Đây mới là sự việc mà Karin trải qua thật.
   </p>
 </blockquote>
-## SPECIFIC TEXT COLOR IN A BLOCK PARAGRAPH
 <img width="1039" height="213" alt="image" src="https://github.com/user-attachments/assets/18befe55-af00-48e0-89f7-ed630e6c813b" />
 <p class="wp-block-paragraph">
   Panel này hay được SS shippers lôi ra làm bằng chứng
@@ -45,7 +42,6 @@ Documentation for custom HTML and CSS in WordPress posts
   </span>…
   Thật sự, tôi không thể hiểu được vì sao lũ thiểu năng này có thể sống được đến tận bây giờ nữa.
 </p>
-## NUMBERED VERTICAL TIMELINE
 <img width="1039" height="1298" alt="image" src="https://github.com/user-attachments/assets/f504596b-fcb2-4616-a660-c54c6b6fe1bf" />
 <div style="display:grid;grid-template-columns:var(--left-col) 1fr;column-gap:28px">
 
